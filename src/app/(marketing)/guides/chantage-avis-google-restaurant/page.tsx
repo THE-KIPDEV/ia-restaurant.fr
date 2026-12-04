@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 
 const pageUrl = "https://ia-restaurant.fr/guides/chantage-avis-google-restaurant";
 const title = "Chantage aux avis Google : que faire pour votre restaurant ?";
@@ -62,6 +64,20 @@ export default function ReviewExtortionGuide() {
         <div className="mt-8 card neon-border p-6">
           <p className="leading-relaxed text-text-secondary">Une série d’avis négatifs suivie d’un message exigeant de l’argent pour les retirer appelle un signalement spécifique. Google recommande de ne pas payer ni négocier et de conserver les preuves. Son <a href="https://support.google.com/business/contact/merchant_extortion?hl=fr" className="text-neon underline">formulaire de signalement d’extorsion</a> est accessible au jour de notre vérification. Il ne garantit pas le retrait des avis.</p>
         </div>
+
+        <aside className="mt-6 card p-5" aria-label="Rédiger la réponse publique">
+          <p className="font-semibold text-text-primary">Pendant le signalement, préparez la réponse publique aux avis visés</p>
+          <p className="mt-2 text-sm leading-relaxed text-text-secondary">Le rédacteur de réponses aux avis propose un brouillon factuel à relire avant publication. Il ne transmet pas de signalement à Google. Chaque réponse coûte 5 jetons ; le plan gratuit inclut 50 jetons par mois, sans carte bancaire.</p>
+          <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center">
+            <Link href="/sign-up" className="btn-primary inline-flex items-center justify-center gap-2">
+              Rédiger ma réponse à l’avis
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+            <span className="text-sm text-text-muted">
+              Sans carte bancaire · Pro à 29 €/mois si vous continuez
+            </span>
+          </div>
+        </aside>
 
         <section className="mt-12">
           <h2 className="text-2xl font-bold text-text-primary">Ce que Google a annoncé en 2026</h2>
