@@ -61,6 +61,14 @@ export default async function HomePage() {
           <p className="mt-3 text-sm leading-relaxed text-text-secondary">Une demande d’argent pour retirer des avis négatifs ? Identifiez le bon canal Google, rassemblez les preuves et distinguez les protections annoncées en avril 2026 de la procédure accessible aujourd’hui.</p>
           <a href="/guides/chantage-avis-google-restaurant" className="mt-4 inline-block text-sm font-medium text-neon underline">Lire le guide pratique</a>
         </article>
+        <article className="mt-4 card p-6">
+          <p className="text-sm text-text-muted">Comparatif · mis à jour le 16 juillet 2026</p>
+          <h3 className="mt-2 text-xl font-semibold text-text-primary">
+            <a href="/formation-ia-restaurant" className="hover:text-neon transition-colors">Formation IA pour restaurant : tarifs, CPF et prise en charge OPCO</a>
+          </h3>
+          <p className="mt-3 text-sm leading-relaxed text-text-secondary">Les formations IA en restauration comparées, ce qui est finançable ou non, et un programme gratuit de 4 semaines pour vous former seul.</p>
+          <a href="/formation-ia-restaurant" className="mt-4 inline-block text-sm font-medium text-neon underline">Comparer les formations IA en restauration</a>
+        </article>
       </section>
       {/* END EDITORIAL */}
     </>

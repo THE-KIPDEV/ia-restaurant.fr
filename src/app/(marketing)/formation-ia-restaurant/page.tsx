@@ -299,6 +299,10 @@ const FAQ: Faq[] = [
     a: "De 397 € TTC à 1 790 € HT selon le format. L'e-learning asynchrone se situe entre 397 € et 590 € TTC (Gael Roques, L'atelier des Chefs). La formation animée en visio ou présentiel monte à 1 790 € HT pour 14 heures chez Crews Education. Plusieurs organismes (AMKG, Démarre Ton Aventure) n'affichent aucun prix public et fonctionnent sur devis.",
   },
   {
+    q: "Comment choisir un formateur IA pour la cuisine ou la restauration ?",
+    a: "Vérifiez trois points avant de payer : le programme détaillé (usages concrets du CHR, pas seulement une présentation générale de l'IA), la mention d'un numéro de fiche RNCP ou RS si vous comptez sur le CPF, et le prix ou un devis écrit. Dans notre comparatif, deux organismes sur cinq n'affichent aucun tarif : demandez-le avant tout rendez-vous.",
+  },
+  {
     q: "Une formation IA restaurant est-elle éligible au CPF ?",
     a: "À notre connaissance, aucune ne l'est aujourd'hui. L'article L6323-6 du Code du travail réserve le CPF aux formations sanctionnées par une certification enregistrée au RNCP ou au répertoire spécifique (RS) de France Compétences. Les formations IA restauration que nous avons relevées délivrent des certificats maison, non enregistrés. Vérifiez toujours le numéro de fiche RNCP/RS sur le site de France Compétences avant de croire une mention « CPF ».",
   },
