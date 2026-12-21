@@ -94,6 +94,13 @@ const seoPages: Record<string, {
       "Les descriptions sont disponibles en français et en anglais, avec un vocabulaire culinaire adapté à votre style de cuisine. L'IA évite les clichés et crée des textes uniques et évocateurs qui mettent en valeur chaque plat.",
     ],
     features: ["Génération en 3 secondes", "3 tons disponibles", "Bilingue FR/EN", "Vocabulaire culinaire adapté", "Copier-coller en un clic", "5 jetons par description"],
+    related: [
+      {
+        href: "/formation-ia-restaurant",
+        label: "Se former à l'IA pour écrire sa carte",
+        desc: "Les descriptions de plats sont l'un des premiers exercices de notre programme gratuit.",
+      },
+    ],
   },
   "repondre-avis-google-restaurant": {
     title: "Répondre aux Avis Google Restaurant avec l'IA — Automatisez vos réponses",
