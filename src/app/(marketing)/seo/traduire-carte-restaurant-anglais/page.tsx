@@ -11,9 +11,9 @@ const LAST_CHECKED_ISO = "2026-07-24T09:00:00+02:00";
 const PUBLISHED_ISO = "2026-07-24T09:00:00+02:00";
 
 export const metadata: Metadata = {
-  title: "Traduire une carte de restaurant en anglais : lexique 2026",
+  title: "Carte de restaurant en anglais : traduire sa carte (lexique 2026)",
   description:
-    "Traduire sa carte FR→EN sans faire fuir les touristes : lexique de 45 termes culinaires, faux-amis (onglet, ris de veau, entrée), erreurs de Google Translate et modèle de carte bilingue.",
+    "Votre carte de restaurant en anglais, sans contresens : lexique de 45 termes culinaires, faux-amis (onglet, ris de veau, entrée), erreurs de Google Translate et modèle de carte bilingue.",
   alternates: { canonical: pageUrl },
   openGraph: {
     type: "article",
@@ -149,6 +149,10 @@ const FAQ: Faq[] = [
   {
     q: "Comment traduire les mentions légales et les allergènes ?",
     a: "Les 14 allergènes du règlement UE 1169/2011 ont des noms anglais officiels (gluten, crustaceans, eggs, fish, peanuts, soybeans, milk, tree nuts, celery, mustard, sesame seeds, sulphites, lupin, molluscs) : reprenez-les tels quels. Pour le reste, « service compris » se dit « service included » et mérite d'être affiché en anglais — les Américains ne savent pas qu'en France le service est déjà dans le prix. « Fait maison » = « homemade », « plat du jour » = « today's special ».",
+  },
+  {
+    q: "Comment dit-on « carte de restaurant » et « menu » en anglais ?",
+    a: "La carte d'un restaurant se dit « menu » en anglais, et la carte des vins « wine list ». Attention au sens inverse : le « menu » français (formule à prix fixe) se dit « set menu » ou « fixed-price menu ». Pour une carte bilingue, intitulez donc la rubrique « Menu » pour la carte et « Set menu » pour vos formules, afin d'éviter qu'un client anglophone attende un prix fixe là où vous proposez des plats à la carte (« à la carte » est aussi compris en anglais).",
   },
   {
     q: "Que veut dire « entrée » pour un client anglophone ?",
